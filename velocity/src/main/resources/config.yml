@@ -1,0 +1,25 @@
+# PluginUpdater (Velocity)
+# Aenderungen mit /vupdater reload uebernehmen.
+
+check-interval-minutes: 60
+check-on-startup: true
+download-timeout-seconds: 60
+notify-failures: true
+
+# Velocity kennt keine OPs: Chat-Meldungen bekommen Spieler mit der Permission
+# pluginupdater.notify (z. B. ueber LuckPerms) UND die Namen hier (kommagetrennt).
+notify-players: ""
+
+# Deine Liste:  Plugin-Name: Link
+# Name = Plugin-ID/-Name (z. B. "ViaVersion"). Datei wird als <Name>.jar gespeichert,
+# alte Dateien dieses Plugins werden beim Herunterfahren ersetzt.
+plugins:
+  ViaVersion: "ViaVersion.download.de/latest"
+  # ViaBackwards: "https://example.com/viabackwards/latest"
+
+messages:
+  prefix: "&8[&bPluginUpdater&8] "
+  updated: "&e{plugin} &7wurde aktualisiert - &aNeustart noetig&7, damit die neue Version aktiv wird."
+  installed: "&a{plugin} &7wurde neu installiert - &aNeustart noetig&7."
+  failed: "&c{plugin} &7konnte nicht aktualisiert werden: &c{error}"
+  pending-join: "&7Es warten &e{count} &7Plugin-Updates auf einen Neustart: &e{plugins}"

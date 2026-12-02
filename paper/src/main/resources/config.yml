@@ -1,0 +1,27 @@
+# PluginUpdater (Paper)
+# Aenderungen mit /pluginupdater reload uebernehmen.
+
+# Wie oft geprueft wird (Minuten). 0 = nur beim Start bzw. per /pluginupdater check
+check-interval-minutes: 60
+# Etwa 15 Sekunden nach dem Serverstart einmal pruefen
+check-on-startup: true
+download-timeout-seconds: 60
+# Fehler (Link kaputt, keine JAR, ...) ebenfalls im Chat melden
+notify-failures: true
+
+# Deine Liste:  Plugin-Name: Link
+# Der Name muss dem Plugin-Namen entsprechen (z. B. "ViaVersion"). Die Datei wird als <Name>.jar gespeichert,
+# alte Dateien dieses Plugins (z. B. ViaVersion-5.0.jar) werden beim Herunterfahren ersetzt.
+# Der Link muss direkt auf die JAR zeigen. Ohne http:// wird https:// ergaenzt.
+plugins:
+  ViaVersion: "ViaVersion.download.de/latest"
+  # ViaBackwards: "https://example.com/viabackwards/latest"
+  # LuckPerms: "https://example.com/luckperms/latest"
+
+# Nachrichten (& = Farbcodes). Platzhalter: {plugin} {error} {count} {plugins}
+messages:
+  prefix: "&8[&bPluginUpdater&8] "
+  updated: "&e{plugin} &7wurde aktualisiert - &aNeustart noetig&7, damit die neue Version aktiv wird."
+  installed: "&a{plugin} &7wurde neu installiert - &aNeustart noetig&7."
+  failed: "&c{plugin} &7konnte nicht aktualisiert werden: &c{error}"
+  pending-join: "&7Es warten &e{count} &7Plugin-Updates auf einen Neustart: &e{plugins}"

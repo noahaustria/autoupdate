@@ -1,0 +1,18 @@
+name: PluginUpdater
+version: 1.0.0
+main: de.noahstudios.pluginupdater.paper.PaperUpdater
+api-version: '1.21'
+authors: [Noah Studios]
+description: Laedt Plugins von eigenen Links, benennt sie um und ersetzt alte Versionen.
+commands:
+  pluginupdater:
+    description: PluginUpdater verwalten
+    usage: /pluginupdater [check|reload|list]
+    aliases: [pupdate]
+permissions:
+  pluginupdater.admin:
+    description: Befehle des PluginUpdaters nutzen
+    default: op
+  pluginupdater.notify:
+    description: Update-Meldungen im Chat erhalten
+    default: op

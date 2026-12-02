@@ -1,0 +1,19 @@
+subprojects {
+    apply plugin: 'java'
+
+    group = 'de.noahstudios'
+    version = '1.0.0'
+
+    repositories {
+        mavenCentral()
+        maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+    }
+
+    // gemeinsamer Code (Download/Austausch-Logik) fuer Paper und Velocity
+    sourceSets.main.java.srcDir("$rootDir/common/src/main/java")
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+    }
+}
